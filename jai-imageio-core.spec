@@ -3,7 +3,7 @@
 
 Name:		jai-imageio-core
 Version:	1.2
-Release:	0.13.%{cvs_ver}cvs.1%{?dist}
+Release:	0.13.%{cvs_ver}cvs.2%{?dist}
 Summary:	Core Java Advanced Imaging Image I/O Tools API
 
 
@@ -59,14 +59,14 @@ find -name '*.class' -exec rm -f '{}' \;
 find -name '*.jar' -exec rm -f '{}' \;
 
 # remove unbuildable items
-%patch0 -p1
-%patch1 -p1
-%patch2 -p1
-%patch3 -p1
+%patch 0 -p1
+%patch 1 -p1
+%patch 2 -p1
+%patch 3 -p1
 
 # remove use of sun.*
 # https://jai-imageio-core.dev.java.net/issues/show_bug.cgi?id=186
-%patch4 -p0
+%patch 4 -p0
 
 # fix latin-1 documentation
 recode latin1..utf-8 COPYRIGHT.txt
