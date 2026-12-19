@@ -8,7 +8,7 @@ Summary:	Core Java Advanced Imaging Image I/O Tools API
 
 
 License:	BSD
-URL:		https://jai-imageio.dev.java.net/
+URL:		https://github.com/jai-imageio/jai-imageio-core
 Source0:	jai-imageio-core-cvs%{cvs_ver}-CLEANED.tar.xz
 Source1:	README-fedora-epel.txt
 
